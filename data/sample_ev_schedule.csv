@@ -1,0 +1,6 @@
+id,arrival_time_min,initial_soc,target_soc,max_charging_power_kW,preferred_departure_min
+EV1,0,0.20,0.90,7.0,120
+EV2,10,0.40,0.90,7.0,60
+EV3,15,0.50,0.95,11.0,180
+EV4,30,0.10,0.80,3.3,90
+EV5,60,0.30,0.85,7.0,240

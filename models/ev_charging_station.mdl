@@ -1,0 +1,6 @@
+# Simulink starter model placeholder
+# Open this in MATLAB Simulink to build a block diagram with:
+# - Multiple EV chargers (current-controlled sources)
+# - SOC blocks (integrators)
+# - Grid max power block (saturation)
+# - Load balancing controller (MATLAB Function block calling load_balancer.m)
